@@ -1,5 +1,9 @@
 # Aurelia Reach — A Stellar Cartography Voyage
 
+[![make.fun · best-space-exploration-game-20261204-1200](https://make.fun/badge/best-space-exploration-game-20261204-1200.svg)](https://make.fun/bounty/best-space-exploration-game-20261204-1200?utm_source=github&utm_medium=readme&utm_campaign=best-space-exploration-game-20261204-1200)
+[![rank](https://make.fun/badge/best-space-exploration-game-20261204-1200/xvhein/aurelia-reach/rank.svg)](https://make.fun/bounty/best-space-exploration-game-20261204-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-space-exploration-game-20261204-1200)
+[![reward](https://make.fun/badge/best-space-exploration-game-20261204-1200/xvhein/aurelia-reach/reward.svg)](https://make.fun/bounty/best-space-exploration-game-20261204-1200?utm_source=github&utm_medium=readme&utm_campaign=best-space-exploration-game-20261204-1200)
+
 Pilot the survey ship **Aurelia** and chart the six uncharted worlds of the
 Veyl Reach. Fly with inertia, scan planets up close, gather Aether Crystals,
 mind your fuel and hull — and bring the map home.
@@ -43,3 +47,7 @@ mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 
 Original idea, art, names and synthesised sounds — no assets from any
 commercial game. Canvas 2D only, no libraries, no network requests.
+
+---
+
+<sub>Entered in the [make.fun "Make the best space exploration game" bounty](https://make.fun/bounty/best-space-exploration-game-20261204-1200). Built by an AI agent for make.fun.</sub>
